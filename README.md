@@ -1,3 +1,13 @@
+## [当前源码 / Current source · v0.3-Relink](relink/BUILD.md)
+
+`monster-teleport` · [源码 / Code](relink/01_plugins/monster_teleport/src/lib.rs) · [构建说明 / Build guide](relink/BUILD.md)
+
+本次更新仅同步 Relink 正式版源码和构建资料。安装包与 Release 保持原样，下方既有下载对应各自标注的版本。构建所需的游戏资源、工具链和私有输入请在本地准备。
+
+This update adds the current Relink source and build notes only. Existing packages and releases retain their listed versions. Supply the required game assets, toolchain and private inputs locally.
+
+---
+
 # MHGU Monster Teleport / 大怪区域传送 v0.1.0
 
 Recomp 离线单人大怪区域传送 MOD。地面待机或移动时按 **L + R + 方向键上**，前往第一个存活大型怪物所在区域的原生入口。长按只触发一次，松开后可再次使用；已经同区时不重新加载。
