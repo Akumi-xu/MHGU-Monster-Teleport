@@ -1,0 +1,23 @@
+大怪区域传送 v0.3-Relink · Relink Runtime Mods · MHGU 1.4.0
+
+离线单人任务中，地面待机或移动时按 L + R + 十字键上，到第一只存活、未隐藏且有可用入口的大型怪物所在区域。使用游戏原有换区入口。同区不重复传送，目标换区后可松开重按。
+
+修复 SDK 樱火龙已生成却没有可用传送目标的问题。保留离线单人、角色动作、血量、换区和入口检查。
+
+完全退出游戏，备份原有 runtime_mods/monster-teleport。把 ZIP 解压到当前 Relink 数据根目录，合并同名目录，在 Runtime Mods 列表启用 monster-teleport 后重启。保留已有 SDK 与资源加载顺序。请勿同时加载同功能的旧插件。
+
+原有按键配置会保留。首次自定义时，把 runtime_mods/monster-teleport/romfs/nativeNX/plugins/monster_teleport.ini.example 复制为同目录的 monster_teleport.ini，编辑并重启。回退时停用新版并恢复备份。
+
+适用于 Windows x64 和 Android ARM64，要求 Relink 原生 ABI 17 / 992。Windows 已在 a2f1aae 上离线验证。Android 仅编译，联机未验证。
+
+Large Monster Teleport v0.3-Relink · Relink Runtime Mods · MHGU 1.4.0
+
+In offline solo hunts, press L + R + D-pad Up while standing or moving on the ground. Travel to the normal entrance of the first living, unhidden large monster’s area with an available entry. If you are already there, you stay put. Release and press again if the monster moves.
+
+Fixes missed SDK Pink Rathian targets. Solo, action, HP, transition and destination checks still apply.
+
+Exit the game and back up runtime_mods/monster-teleport. Extract this ZIP into your active Relink data root. Merge folders, enable monster-teleport in Runtime Mods and restart. Keep your SDK and resource order. Disable older copies of the same plugin.
+
+Your existing key bindings are preserved. To customize the defaults, copy runtime_mods/monster-teleport/romfs/nativeNX/plugins/monster_teleport.ini.example to monster_teleport.ini in the same folder. Edit it and restart. To roll back, disable the new version and restore the backup.
+
+Windows x64 and Android ARM64 share this package. Requires Relink native ABI 17 / 992. Tested offline on Windows a2f1aae. Android was compiled only. Multiplayer was not tested.
